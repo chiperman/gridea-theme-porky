@@ -126,6 +126,14 @@
     "note": "链接地址"
   },
   {
+    "name": "friendLink",
+    "label": "友链",
+    "group": "友链",
+    "value": "",
+    "type": "input",
+    "note": "友链链接地址"
+  },
+  {
     "name": "DarkScheme",
     "label": " 夜间主题色 ",
     "group": " 夜间主题色 ",
